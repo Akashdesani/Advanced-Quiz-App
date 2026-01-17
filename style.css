@@ -1,0 +1,90 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    height:100vh;
+    background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+.container{
+    width:400px;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.glass{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    box-shadow:0 0 25px cyan;
+}
+
+.option{
+    background:rgba(255,255,255,0.2);
+    margin:8px 0;
+    padding:10px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.option:hover{
+    background:cyan;
+    color:black;
+}
+
+.bottom{
+    display:flex;
+    justify-content:space-between;
+    margin-top:15px;
+}
+
+button{
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: cyan;
+    font-weight: bold;
+    margin: 8px 0;   /* ⭐ IMPORTANT */
+    width: 100%;
+}
+
+
+.hidden{
+    display:none;
+}
+
+input{
+    width:100%;
+    padding:8px;
+    margin:10px 0;
+    border-radius:5px;
+    border:none;
+}
+
+/* Certificate */
+#certificate{
+    margin-top:20px;
+    padding:20px;
+    border:2px solid cyan;
+    border-radius:10px;
+    background:#020617;
+}
+
+#certificate h1{
+    color:cyan;
+}
+
+.footer{
+    margin-top:10px;
+    font-size:12px;
+}

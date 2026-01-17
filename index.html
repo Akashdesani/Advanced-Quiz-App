@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Advanced Quiz App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container glass">
+
+    <h1>⚡ Quiz Challenge ⚡</h1>
+
+    <!-- QUIZ BOX -->
+    <div id="quizBox">
+        <h2 id="question"></h2>
+        <div id="options"></div>
+
+        <div class="bottom">
+            <span id="timer">⏱️ 15</span>
+            <button onclick="nextQuestion()">Next</button>
+        </div>
+    </div>
+
+    <!-- RESULT BOX -->
+    <div id="resultBox" class="hidden">
+        <h2>🎉 Quiz Completed</h2>
+        <p id="scoreText"></p>
+        <p id="percentText"></p>
+
+        <input type="text" id="username" placeholder="Enter Your Name">
+
+        <button onclick="generateCertificate()">🎓 Generate Certificate</button> <Br>
+        <button onclick="downloadCertificate()">⬇️ Download Certificate</button> <br>
+        <button onclick="location.reload()">🔄 Restart</button>
+
+        <!-- CERTIFICATE -->
+        <div id="certificate" class="hidden">
+            <h1>Certificate of Completion</h1>
+            <p>This certifies that</p>
+            <h2 id="certName"></h2>
+            <p>has successfully completed the Quiz</p>
+            <p id="certScore"></p>
+            <p class="footer">Issued by Desani Technology</p>
+        </div>
+    </div>
+
+</div>
+
+<!-- html2canvas -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
